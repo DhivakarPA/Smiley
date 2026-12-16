@@ -22,12 +22,73 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<html>
+    <head>
+        <title>SMILEYIMAGE</title>
+        <style>
+            body
+            {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+                margin: 0;
+            }
+            canvas
+            {
+                border: 2px black solid;
+                background-color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <canvas id="graph" height="450" width="380"></canvas>
+        <script>
+            var c = document.getElementById('graph');
+            var ctx = c.getContext('2d');
+            
+            ctx.font = '24px Arial';
+            ctx.fillStyle = 'blue';
+            ctx.textAlign = 'center';
+            ctx.fillText('DHIVAKAR P A', 190, 410);
 
+            // Face
+            ctx.beginPath();
+            ctx.arc(190, 175, 75, 0, 2 * Math.PI);
+            ctx.fillStyle = 'yellow';
+            ctx.strokeStyle = 'black';
+            ctx.lineWidth = 1.5;
+            ctx.fill();
+            ctx.stroke();
+
+            // Left Eye
+            ctx.beginPath();
+            ctx.arc(165, 160, 6, 0, 2 * Math.PI);
+            ctx.fillStyle = 'black';
+            ctx.fill();
+
+            // Right Eye
+            ctx.beginPath();
+            ctx.arc(215, 160, 6, 0, 2 * Math.PI);
+            ctx.fillStyle = 'black';
+            ctx.fill();
+
+            // Smile
+            ctx.beginPath();
+            ctx.arc(190, 180, 40, 0.15 * Math.PI, 0.85 * Math.PI);
+            ctx.strokeStyle = 'black';
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+        </script>
+    </body>
+</html>
+```
 
 
 ## OUTPUT
 
-
+![alt text](image.png)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
